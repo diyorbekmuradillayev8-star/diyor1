@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modal</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="wraper">
+      <button class="btn show-btn" id="show-btn">Show Modal</button>
+      <!-- Modal -->
+      <div class="modal hidden" id="modal">
+        <!-- modal heder -->
+        <div class="modal-heder">
+          <h3>I Love BMW ❤️</h3>
+          <button class="btn close-btn" id="close-btn">
+            <i class="fas fa-close"></i>
+          </button>
+        </div>
+        <!-- Modal Bady -->
+        <div class="modal-bady">
+          <h2 class="modal-titel">Model Title</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias
+            cumque cupiditate laboriosam corrupti delectus officiis in debitis
+            quaerat, eaque sit earum inventore eius ea fugit molestiae enim
+            accusantium architecto repudiandae ipsam tempora numquam optio
+            temporibus ut? Voluptatibus veritatis qui aliquam odit voluptas
+            adipisci eius architecto!
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="overlay hidden" id="overlay"></div>
+    <!-- JAvaScrip -->
+    <script src="app.js"></script>
+  </body>
+</html>
